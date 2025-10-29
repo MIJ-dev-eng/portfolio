@@ -1,0 +1,306 @@
+body{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#popupimg{
+    position: relative;
+    top: 0px;
+    left: 0px;
+    scale: 100%;  
+}
+#popupmsg{
+    background-color:black;
+    position: fixed;
+    top: 150px;
+    left: 555px;
+    scale: 170%;
+    border-radius: 3px;
+    border: 2px solid gray;
+    box-shadow: 5px  5px 30px 5px ;
+    animation: animei;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-delay: 0s;
+    cursor: auto;
+}
+@keyframes animei {
+    0%{  scale: 0%;}
+   
+    50%{  scale: 0%;}
+    75%{  scale: 0%;}
+    100%{  scale: 100%;}
+    
+}
+#firstpar{
+    color: white;
+    font-family: fantasy;
+    position: relative;
+    left: 80px;
+    bottom: 40px;
+}
+#secondpar{
+    color: white;
+    font-family: fantasy;
+    position: relative;
+    left: 20px;
+    bottom: 55px;
+}
+#plc{
+    position: relative;
+    left:20px;
+    bottom: 30px;
+    border: none;
+    background-color: rgb(129, 161, 161);
+    border-radius: 3px;
+    color:rgb(241, 238, 238); ;
+    padding: 3px 4px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#popupbtn{
+    position: relative;
+    left: 60px;
+    bottom: 20px;
+    border: none;
+    background-color: rgb(129, 161, 161);
+    border-radius: 3px;
+    color:rgb(241, 238, 238); ;
+    padding: 3px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#shapediv{
+    position: relative;
+    left: 25px;
+    top: 20px;
+    background-color:rgb(241, 238, 238); 
+    width: 210px;
+    height: 100px;
+    border-radius: 320px 320px 0px 0px;
+    margin: 20px;
+}
+.popupmsgnone{
+    display: none;
+}
+#plc:hover{
+    border: none;
+}
+#plc:focus{
+    border: none;
+}
+#plc:focus(:placeholder-shown){
+    bottom: -0.5rem;
+    font-size: 0.75rem;
+}
+
+body{
+    background-color: rgb(0, 0, 0);
+}
+#startup{
+    position: relative;
+    bottom: 109px;
+    left: 500px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    width: 390px;
+    height: 250px;
+    backdrop-filter: blur(6px);
+    font-family: 'poppins',sans-serif;
+}/*
+input{
+    position: absolute;
+    left: 45px;
+    bottom: 90px;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    background: white;
+}*/
+input{
+    padding: 10px 0px;
+    background: transparent;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    position: fixed;
+    right: 35px;
+    bottom: 90px;
+    border-radius: 3px;
+    color: #fff;
+    font-family: monospace;
+    font-size: 27px;
+}
+#startup h2{
+    color: #fff;
+    position: relative;
+    left: 170px;
+}
+#startup span{
+    position: relative;
+    right: 85px;
+}
+#startup button{
+    position: absolute;
+    bottom: 30px;
+    left: 130px;
+    padding: 9px 2px 4px 2px;
+    transition: 0.3s ease all;
+    z-index: 1;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+}
+#startup button:hover,#startup button:focus{
+    border-bottom: 2px solid  rgba(255, 255, 255, 0.2) ;
+    z-index: -1;
+    transform: translateX(-2px);
+}
+#startup button:active{
+    transform: scale(0.9);
+    transform: translateX(2px);
+    border-bottom: 2px solid white;
+}
+.vidbg{
+    position: relative;
+    width: 32%;
+    height: 309px;
+    bottom: 370px;
+    left: 470px;
+}
+.startupgone{
+    display: none;
+}
+.popup{
+    display: block;
+    position: fixed;
+    bottom: 184px;
+    left: 500px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    width: 390px;
+    height: 170px;
+    backdrop-filter: blur(6px);
+    font-family: 'poppins',sans-serif;
+    animation: animei;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-delay: 0s;
+    color: white;
+    scale: 100%;
+}
+.popup1{
+    display: none;
+    scale: 100%;
+    position: relative;
+}
+#poph2{
+    position: relative;
+    left: 135px;
+}
+#named{
+    position: absolute;
+    top: 30px;
+    background-color: transparent;
+    border-radius: 7px;
+    justify-content: middle;
+    color: rgb(216, 165, 99);
+    font-size: 20px;
+    text-align: start;
+    overflow: hidden;
+    text-overflow: hidden;
+    width: 185px;
+    height: 80px;
+}
+#portbtn{
+    position: relative;
+    top: 55px;
+    left: 128px;
+    padding: 9px 2px 4px 2px;
+    transition: 0.3s ease all;
+    z-index: 1;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+}
+#portbtn:hover,#portbtn:focus{
+    border-bottom: 2px solid  rgba(255, 255, 255, 0.2) ;
+    z-index: -1;
+    transform: translateX(-2px);
+}
+#portbtn:active{
+    transform: scale(0.9);
+    transform: translateX(2px);
+    border-bottom: 2px solid white;
+}
+#bgname{
+    width: 20px;
+    height: 20px;
+
+}
+.form1{
+    position: relative;
+    top: 16px;
+    left:69px;
+    font-family: monospace;
+    font-size: 27px;
+    color:rgba(255, 255, 255, 0.2);
+}
+.added{
+    width: 34px;
+    height: 15px;
+    position: relative;
+    bottom: 0px;
+    top: 0px;
+    left: 60px;
+    right:80px;
+    font-family: cursive;
+    font-size: 13px;
+    z-index: 1;
+    background:wheat;
+    border-left: 2px solid thick;
+    padding: 0.12px;
+    border-radius: 2px;
+    color: #000000;
+    font-weight: 900;
+}
+#homeshape{
+    background-image:url(eba20887-6797-4342-9385-5ebc2381b276.jpg) ;
+    width: 102%;
+    height: 600px;
+    position: relative;
+    right: 12px;
+    bottom: 9px;
+}
+/*
+#homeshape1{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    position: relative;
+    bottom: 150px;
+    height: 380px;
+    border-radius: 0% 0% 1000% 1000%;
+}*/
+#rec{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    left: 540px;
+    bottom: 50px;
+    color: wheat;
+}
+#rec button{
+    border: none;
+    background-color: transparent;
+    border-radius: 5px;
+    border: 2px solid green;
+    padding: 5px;
+    margin: 6px;
+    position: relative;
+    right: 2px;
+    bottom: 3px;
+    font-family: cursive;
+    color: white;
+}

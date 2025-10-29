@@ -1,0 +1,857 @@
+html:focus{
+    scroll-behavior: smooth;
+}
+#bodydiv{
+    height: max-content;
+}
+body, html{
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+    transition: 0.4s ease;
+}
+html::-webkit-scrollbar{
+    width: 0.5rem;
+}
+html::-webkit-scrollbar-track{
+    background-color:rgb(129, 161, 161);
+}
+html::-webkit-scrollbar-thumb{
+    background-color: black;
+}
+html::-webkit-scrollbar-thumb:hover{
+    background-color: rgb(59, 52, 52);
+}
+#imglogo{
+    width: 40px;
+    height: 40px;
+    border: 2px dotted black;
+    border-radius: 100px  100% 100px 100%;
+    background-color: rgb(129, 161, 161);
+    position: relative;
+    left: 100px;
+    top: 5px;
+    
+}
+html{
+    
+    scroll-behavior: 0.5s ease smooth;
+}
+body{
+    scroll-behavior: 0.5s ease smooth;
+    scrollbar-width: none;
+    scrollbar-color: green;
+    overflow-x: hidden;
+
+}
+#logoname{
+    position: relative;
+    font-size: x-large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: lighter;
+    font-style: normal;
+    left: 150px;
+    bottom: 35px;
+}
+#headerbtn{
+    text-decoration: none;
+    position: relative;
+    left: 550px;
+    bottom: 60px;
+    z-index: 1;
+    color: black;
+    font-size: large;
+    transition: 0.3s ease all;
+    padding:8px 8px 6px 6px ;
+    border: none;
+    background: transparent;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+}
+#headerbtn1{
+    text-decoration: none;
+    position: relative;
+    left: 700px;
+    bottom: 82px;
+    z-index: 1;
+    color: black;
+    font-size: large;
+    transition: 0.3s ease all;
+    padding:8px 8px 6px 6px ;
+    border: none;
+    background: transparent;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+}    
+#headerbtn2{
+    color: black;
+    z-index: 1;
+    transition: 0.3s ease all;
+    text-decoration: none;
+    position: relative;
+    left: 800px;
+    bottom:104px;
+    padding:8px 7px 6px 5px ;
+    margin: 0px 0px 0px 60px;
+    border: none;
+    background: transparent;
+    font-weight: bolder;
+    font-size: large;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#headerbtn3{
+    z-index: 1;
+    transition: 0.3s ease all;
+    font-size: large;
+    color: black;
+    text-decoration: none;
+    position: relative;
+    left: 900px;
+    bottom: 126px;
+    padding:8px 7px 6px 5px ;
+    margin: 0px 0px 0px 100px;
+    border: none;
+    background: transparent;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#headerbtn4{
+    z-index: 1;
+    transition: 0.3s ease all;
+    font-size: large;
+    color: black;
+    text-decoration: none;
+    position: relative;
+    left: 1040px;
+    bottom: 150px;
+    padding:8px 7px 6px 5px ;
+    margin: 0px 0px 0px 100px;
+    border: none;
+    background: transparent;
+    font-weight: bolder;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+@keyframes btnhead{
+    0%{
+        opacity: 1;
+        scale: 0;
+        border-bottom: 2px solid #ffffff;
+        border-bottom-width: -1;
+        clip-path: inset(20% 5% 0 0);
+    }
+    25%{
+        opacity: 1;
+        scale: 1;
+        border-bottom: 2px solid  #3442ac;
+    }
+    50%{
+        opacity: 1;
+        scale: 1;
+        border-bottom: 2px solid  #f800ae;
+    }
+    75%{
+        opacity: 1;
+        scale: 1;
+        border-bottom: 2px solid  #c300ff;
+    }
+    100%{
+        clip-path: inset(0% 0% 0 0);
+        opacity: 1;
+        scale: 1;
+        border-bottom-width: 1;
+        border-bottom: 2px solid  #505bb1;
+    }
+} 
+#headertag{
+    position: fixed;
+    right: 0px;
+    top: 0px;
+    background-color: rgb(241, 238, 238);
+    width: 100%;
+    height: 60px;
+    border: none;
+    box-shadow: 1px 1px 10px 1px;
+    animation: head;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 1s;
+}
+@keyframes head {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+#popupimg{
+    position: relative;
+    top: 0px;
+    left: 0px;
+    scale: 100%;  
+}
+#popupmsg{
+    background-color:black;
+    position: fixed;
+    top: 150px;
+    left: 555px;
+    scale: 170%;
+    border-radius: 3px;
+    border: 2px solid gray;
+    box-shadow: 5px  5px 30px 5px ;
+    animation: animei;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-delay: 0s;
+    cursor: auto;
+}
+@keyframes animei {
+    0%{  scale: 0%;}
+   
+    50%{  scale: 0%;}
+    75%{  scale: 0%;}
+    100%{  scale: 170%;}
+    
+}
+#firstpar{
+    color: white;
+    font-family: fantasy;
+    position: relative;
+    left: 80px;
+    bottom: 40px;
+}
+#secondpar{
+    color: white;
+    font-family: fantasy;
+    position: relative;
+    left: 20px;
+    bottom: 55px;
+}
+#plc{
+    position: relative;
+    left:20px;
+    bottom: 30px;
+    border: none;
+    background-color: rgb(129, 161, 161);
+    border-radius: 3px;
+    color:rgb(241, 238, 238); ;
+    padding: 3px 4px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#popupbtn{
+    position: relative;
+    left: 60px;
+    bottom: 20px;
+    border: none;
+    background-color: rgb(129, 161, 161);
+    border-radius: 3px;
+    color:rgb(241, 238, 238); ;
+    padding: 3px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#shapediv{
+    position: relative;
+    left: 25px;
+    top: 20px;
+    background-color:rgb(241, 238, 238); 
+    width: 210px;
+    height: 100px;
+    border-radius: 320px 320px 0px 0px;
+    margin: 20px;
+}
+.popupmsgnone{
+    display: none;
+}
+#lorem{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+#content{
+    position: relative;
+    top: 200px;
+    right: 6px;
+    height: 3210px;
+}
+#greetings{
+    position: relative;
+    left: 120px;
+    bottom: 1450px;
+    font-weight: 1000;
+    font-size:350%;
+    color: #00003a;
+    animation: slideleft;
+    animation-delay: 0s;
+    animation-duration: 1.4s;
+    animation-iteration-count: 1;
+}
+#greet1{
+    position: relative;
+    left: 20px;
+    bottom: 0px;
+    font-weight: 1000;
+    font-size:120%;
+    color: rgb(228, 138, 3);
+    animation: slideleft;
+    animation-delay: 0s;
+    animation-duration: 1.5s;
+    animation-iteration-count: 1;
+}
+#knowledge{
+    position: relative;
+    left: 125px;
+    bottom: 1450px;
+    font-size: 170%;
+    animation: slideleft;
+    animation-delay: 0s;
+    animation-duration: 1.5s;
+    animation-iteration-count: 1;
+}
+@keyframes typing {
+    from{width: 0;}
+    to{width: 100%;}
+    
+}
+@keyframes blink{
+    50%{
+        border-color: transparent;
+    }
+}
+#typingtxt{
+    color: rgb(228, 138, 3);
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 1px solid;
+    animation: typing 6s steps(20) forwards,blink 1s step-end infinite alternate-reverse;
+    animation-iteration-count: infinite;
+}
+#typingtxt1{
+    position: relative;
+    top: 35px;
+    right: 241px;
+    color: rgb(228, 138, 3);
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 1px solid;
+    animation: typing 7s steps(20) forwards,blink 1.5s step-end infinite alternate-reverse;
+    animation-iteration-count: infinite;
+}
+#typingtxt2{
+    position: relative;
+    top: 69px;
+    right: 403px;
+    color: rgb(228, 138, 3);
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 1px solid;
+    animation: typing 8s steps(20) forwards,blink 2s step-end infinite alternate-reverse;
+    animation-iteration-count: infinite;
+}
+#homeimg{
+    position: relative;
+    left: 660px;
+    bottom: 1750px;
+    border-radius:800px 1px 800px 1px ;
+    height: 400px;
+    width: 590px;
+    animation: slidein;
+    animation-delay: 0s;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    background: transparent;
+    transform: rotateZ(31deg);
+    backdrop-filter: blur(10px);
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+@keyframes slidein {
+    from{
+        opacity: 0;
+        scale: 0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }    
+}
+@keyframes slideleft {
+    from{
+        opacity: 0;
+        transform: translateX(0px);
+        transform: translateY(0px);
+        transform: rotateX(150deg);
+        scale: 0;
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+        transform: translateY(0px);
+        transform: rotateX(0deg);
+        scale: 1;
+    }    
+}
+#About{
+    position: relative;
+    right: 0px;
+    left: 0px;
+    top: 1255px;
+    width: 103%;
+    height: 660px;
+    background-color:  rgb(241, 238, 238);
+    color: #00003a;
+    border-radius: 5px;
+}
+#abtdiv{
+    position: relative;
+    left: 300px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+#abthead{
+    position: relative;
+    left: 400px;
+    top: 150px;
+    font-size: 250%;
+    color:#00003a;
+    animation: abtanime;
+    animation-range: entry 0% cover 45%;
+    animation-timeline: view();
+    animation-duration: 4s;
+}
+.abtimg{
+    position: relative;
+    left: 70px;
+    background-image: url(2hh.jpeg);
+    background-size: cover;
+    bottom: 220px;
+    width: 500px;
+    height: 400px;
+    border: 10px double #00000a;
+    border-radius: 100%;
+    animation: imganime;
+    animation-timeline: view();
+    animation-duration: 4s;
+    animation-range: entry 0% cover 45%;
+    cursor: pointer;
+}
+#abtimg:hover{
+    box-shadow: 0 0 200px black;
+}
+.abtimgs{
+    position: relative;
+    left: 70px;
+    bottom: 220px;
+    background-image:url(Leonardo_Phoenix_09_a_focused_young_man_with_short_messy_brown_1.jpg);
+    background-position-x: 30px;
+    width: 500px;
+    background-size: cover;
+    height: 400px;
+    border: 10px double #00000a;
+    border-radius: 100%;
+    cursor: pointer;
+    animation: abtimgspn;
+    animation-duration: 2s;
+}
+#abtimgdiv{
+    position: relative;
+    background-color: rgb(129, 161, 161);;
+    left: 70px;
+    bottom:645px;
+    width: 500px;
+    height: 400px;
+    border: 10px double #00003a;
+    border-radius: 100%;
+    animation: imganime;
+    animation-timeline: view();
+    animation-duration: 4s;
+    animation-range: entry 0% cover 45%;
+}  
+#mainabt{
+    position: relative;
+    left: 430px;
+    top: 190px;
+    font-size: x-large;
+    animation: abtanime;
+    animation-range: entry 0% cover 30%;
+    animation-timeline: view();
+    animation-duration: 4s;
+
+}
+#subtitle{
+    color: rgb(228, 138, 3);
+    font-size: 80%;
+    font-weight: 900;
+}
+#spn{
+    position: relative;
+}
+#spn1{
+    position: relative;
+    right: 25px;
+}
+#spn2{
+    position: relative;
+    right: 70px;
+}
+#abtbtn:hover{
+    background-color: #0c0c52;
+    box-shadow: 0px 0px 10px black;
+    transition: ease-in-out;
+}
+#abtbtn{
+    position: relative;
+    left: 550px;
+    top: 200px;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00003a;
+    color: rgb(241, 238, 238);
+    font-size: medium;
+    cursor: pointer;
+}
+.animate{
+    position: relative;
+    left: 10px
+}
+#spnbtn{
+    font-family: cursive;
+}
+@keyframes imganime {
+    from{
+        opacity: 0;
+        scale: 0;
+        transform: translateX(-500px);
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+        transform: translatex(0px);
+    }
+    
+}
+@keyframes abtanime {
+    from{
+        opacity: 0.5;
+        scale: 0;
+        transform: translateX(-300px);
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+        transform: translateX(0px);
+    }
+    
+}
+#headertag nav li{
+    text-decoration: none;
+    list-style: none;
+}
+#headerbtn:hover{
+    border-bottom: 2px solid #505bb1;
+    z-index: 1;
+    color:#505bb1;
+    cursor: pointer;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.2s;
+}
+#headerbtn1:hover{
+    border-bottom: 2px solid #505bb1;
+    z-index: 1;
+    color:#505bb1;
+    cursor: pointer;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.2s;
+}
+#headerbtn:active{
+    transform: scale(0.7);
+    border-bottom: 1px solid  #505bb1;
+    color:#e0e2f0;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.5s;
+}
+#headerbtn1:active{
+    transform: scale(0.7);
+    border-bottom: 1px solid  #505bb1;
+    color:#e0e2f0;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.5s;
+
+}
+#headerbtn2:hover{
+    border-bottom: 2px solid #505bb1;
+    color:#505bb1;
+    cursor: pointer;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.2s;
+}
+#headerbtn2:active{
+    transform: scale(0.7);
+    border-bottom: 1px solid  #505bb1;
+    color:#e0e2f0;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.5s;
+}
+#headerbtn3:hover{
+    border-bottom: 2px solid #505bb1;
+    color:#505bb1;
+    cursor: pointer;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration:0.2s;
+}
+#headerbtn3:active{
+    transform: scale(0.7);
+    border-bottom: 1px solid  #505bb1;
+    color:#e0e2f0;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.5s;
+}
+#headerbtn4:hover{
+    border-bottom: 2px solid #505bb1;
+    color:#505bb1;
+    cursor: pointer;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.2s;
+}
+#headerbtn4:active{
+    transform: scale(0.7);
+    border-bottom: 1px solid  #505bb1;
+    color:#e0e2f0;
+    animation: btnhead;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-duration: 0.5s;
+}
+#prjdiv{
+    background-color: darkgray;
+    position: relative;
+    bottom: 1575px;
+    width: 106%;
+    height: 770px;
+    right: 2px;
+    overflow-y: hidden;
+    overflow-x: unset;
+}
+#prjdiv::-webkit-scrollbar{
+    height: 0.5rem;
+}
+#prjdiv::-webkit-scrollbar-track{
+    background-color:rgb(129, 161, 161);
+}
+#prjdiv::-webkit-scrollbar-thumb{
+    background-color: black;
+}
+#prjdiv::-webkit-scrollbar-thumb:hover{
+    background-color: rgb(59, 52, 52);
+}
+#prj1head{
+    position:relative;
+    left: 589px;
+    bottom: 2382px;
+    font-size: 60px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 100;
+    animation: abtanime;
+    animation-range: entry 0% cover 50%;
+    animation-timeline: view();
+    animation-duration: 10s;
+}
+#move1{
+    position:relative;
+    left: 49px;
+    bottom: 2282px;
+    font-size: 100px;
+    font-family: monospace;
+    font-weight: 100;
+    border-radius: 40px;
+    border: 5px double red;
+    padding: 0px 3px 4px 3px;
+    background: transparent;
+    cursor: pointer;
+}
+#move1:hover{
+    background-color: red;
+    border: 5px solid black;
+    color: darkgray;
+    scale: 1.1;
+}
+#move1:active{
+    scale: 1.05;
+}
+#move2:hover{
+    background-color: green;
+    border: 5px solid black;
+    color: darkgray;
+    scale: 1.1;
+}
+#move2:active{
+    scale: 1.05;
+}
+#move2{
+    position:relative;
+    left: 1169px;
+    bottom: 2282px;
+    font-size: 100px;
+    font-family: monospace;
+    font-weight: 100;
+    border-radius: 40px;
+    border: 5px double green;
+    padding: 0px 3px 4px 3px;
+    background: transparent;
+    cursor: pointer;
+}
+#prjimgs{
+    background-image: url(0c95109b-b7d6-456b-b2b6-c10f1dc628e7.jpg);
+    background-size: cover;
+    position: relative;
+    left:10%;
+    top: 100px;
+    width: 450px;
+    height: 550px;
+    border-radius: 4px;
+    animation: abtanime1;
+    animation-range: entry 0% cover 42%;
+    animation-timeline: view();
+    animation-duration: 2s;
+    scale: 0.9;
+}
+#prjimgs1{
+    background-image: url(0c95109b-b7d6-456b-b2b6-c10f1dc628e7.jpg);
+    background-size: cover;
+    position: relative;
+    left:55%;
+    bottom: 450px;
+    width: 450px;
+    height: 550px;
+    border-radius: 4px;
+    animation: abtanime1;
+    animation-range: entry 0% cover 42%;
+    animation-timeline: view();
+    animation-duration: 2s;
+    scale: 0.9;
+}
+#prjimgs2{
+    background-image: url(0c95109b-b7d6-456b-b2b6-c10f1dc628e7.jpg);
+    background-size: cover;
+    position: relative;
+    left:112.4%;
+    bottom: 1000px;
+    width: 450px;
+    height: 550px;
+    border-radius: 4px;
+    animation: abtanime1;
+    animation-range: entry 0% cover 42%;
+    animation-timeline: view();
+    animation-duration: 2s;
+    scale: 0.9;
+}
+#prjimgs3{
+    background-image: url(0c95109b-b7d6-456b-b2b6-c10f1dc628e7.jpg);
+    background-size: cover;
+    position: relative;
+    left:156%;
+    bottom: 1550px;
+    width: 450px;
+    height: 550px;
+    border-radius: 4px;
+    animation: abtanime1;
+    animation-range: entry 0% cover 42%;
+    animation-timeline: view();
+    animation-duration: 2s;
+    scale: 0.9;
+}
+#prjimgs4{
+    background-color: rgb(54, 44, 44);
+    position: relative;
+    left:200%;
+    bottom: 1450px;
+    width: 450px;
+    height: 550px;
+    border-radius: 4px;
+    animation: abtanime1;
+    animation-range: entry 0% cover 42%;
+    animation-timeline: view();
+    animation-duration: 2s;
+    scale: 0.9;
+}
+#prj1{
+    cursor: pointer;
+    width: 430px;
+    height: 380px;
+    position: relative;
+    left: 10px;
+    top: 10px;
+    border-radius: 10px;
+}
+#prj1:hover{
+    box-shadow: 0px 0px 35px black;
+    transform: rotate(1.8deg);
+    transition: ease-in-out;
+    scale: 1.05;
+}
+@keyframes abtanime1 {
+    from{
+        opacity: 0.2;
+        scale: 0;
+        transform: translateX(-1000px);
+    }
+    to{
+        opacity: 1;
+        scale: 0.5;
+        transform: translateX(0px);
+    }
+    
+}
+#homeshape{
+    background-color: rgb(0, 0, 0);
+    width: 40%;
+    height: 300px;
+    position: relative;
+    top: 1000px;
+    left: 200px;
+}
+#homebg{
+    width: 107%;
+    height: 670px;
+    position: relative;
+    bottom: 840px;
+}
+.headerbtnactive{
+    color: #505bb1;
+}
+#skillsimg{
+    background-color: green;
+    width: 103%;
+    height: 690px;
+    position: relative;
+    bottom: 1350px;
+    right: 10px;
+}
+#ctcblock{
+    background-color: yellow;
+    width: 103%;
+    height: 690px;
+    position: relative;
+    bottom: 1350px;
+    right: 10px;
+}
+#sillsimg{
+    background-size: cover;
+    width: 100%;
+    height: 690px;
+}

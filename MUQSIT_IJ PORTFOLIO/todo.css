@@ -1,0 +1,183 @@
+.tododi{
+  position: relative;
+  background-image: url(5624ca94-b8e4-41ba-a607-7b47053ed318.jpg);
+  width: 40%;
+  bottom: 115px;
+  height: 690px;
+  scroll-snap-type: mandatory;
+  overflow: scroll;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+.tododi::-webkit-scrollbar{
+  width: 0.7rem;
+}
+.tododi::-webkit-scrollbar-track{
+  background-color:rgb(170, 194, 194);
+}
+.tododi::-webkit-scrollbar-thumb{
+  background-color:  rgb(56, 39, 7);
+  padding: 20px;
+}
+.tododi::-webkit-scrollbar-thumb:active{
+  background-color: rgb(69, 30, 10);
+}
+input{
+  padding: 14px 4px;
+  outline: none;
+  border: 1px solid;
+  border-radius: 4px;
+  position: relative;
+  left: 520px;
+  top: 290px;
+  font-size: 20px;
+  font-family:  cursive;
+}
+.inputidcs{
+  position: relative;
+  left: 813px;
+  top: 290px;
+}
+span{
+  position: relative;
+  top: 328px;
+  left: 490px;
+  background-color: red;
+  padding: 0px 5px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+}
+.clearbtn2{
+  position: relative;
+  left: 781px;
+}
+#bodydiv{
+  background-image: url(2c303b43-7e31-4694-aafb-a0de9e8c8a35.jpg);
+  width: 100%;
+  height: 650px;
+  position: fixed;
+  bottom: 0px;
+  right: 0px;
+}
+#click{
+  background-color: rgb(0, 0, 0);
+  width: 29px;
+  height: 4px;
+  margin: 2px 0px 0px 0px;
+  border: none;
+}
+#click:hover,#clicked:hover{
+  scale: 1.2;
+  box-shadow: 0px 0px 75px;
+}
+#click:active,#clicked:active{
+  scale: 0.9;
+}
+#clicked{
+  cursor: pointer;
+  position: relative;
+  left: 1310px;
+  bottom: 0px;
+  width: 29px;
+  background: transparent;
+}
+header{
+  position: relative;
+  right: 2000px;
+  display: grid;
+  grid-template-columns: 400px 100px;
+  column-gap: 10px;
+  row-gap: 20px;
+  font-family: cursive;
+  color: rgb(238, 255, 228);
+}
+.todomsg{
+  position: relative;
+  left: 20px;
+  top: 100px;
+}
+.addbtn{
+  border:none;
+  background-color: green;
+  padding: 21px 29px;
+  border-radius: 2px;
+  font-family: cursive;
+  cursor: pointer;
+  position: relative;
+  left: 819px;
+  top: 214px;
+}
+.addbtn:active{
+  scale: 0.98;
+}
+.addbtn2{
+  position: relative;
+  left: 1110px;
+}
+#deletebtn{
+  background-color: rgb(255, 0, 0);
+  position: relative;
+  font-size: 20px;
+  padding: 5px 25px;
+  border: none;
+  border-radius: 7px;
+  font-family: cursive;
+  color: white;
+  cursor: pointer;
+  
+}
+#deletebtn:active{
+  scale: 0.95;
+}
+h1{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  word-spacing: 4px;
+  letter-spacing: 12px;
+  font-weight: 1000;
+  position: relative;
+  right: 450px;
+  border-bottom: 2px solid rgb(216, 185, 129);;
+  width: 437px;
+  color: aquamarine;
+}
+.titleh1{
+  position: relative;
+  left: 40px;
+  top: 10px;
+}
+h2{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  word-spacing: 4px;
+  font-size: 70px;
+  letter-spacing: 22px;
+  font-weight: 1000;
+  position: fixed;
+  left: 310px;
+  bottom: 360px;
+}
+.nonh2{
+  font-size: 30px;
+  position: relative;
+  left: 750px;
+  bottom: 680px;
+}
+h3{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  word-spacing: 0px;
+  font-size: 15px;
+  letter-spacing: 18px;
+  position: fixed;
+  bottom: 555px;
+  left: 1010px;
+  color: darkslategrey;
+  background: transparent;
+  display: grid;
+  grid-template-columns: 300px;
+  height: 20px;
+  width:210px;
+  font-weight: 1000;
+}
+#todoelement{
+  word-wrap: break-word;
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIJ Portfolio</title>
+</head>
+<link rel="stylesheet" href="PORTFOLIO.CSS">
+<body>
+
+<div id="bodydiv"> 
+    
+    <div id="content">
+        <!--abt section-->
+        <section id="About">
+            <div id="abtdiv">
+                <h3 id="abthead">I'm MIJ  <br> <span id="subtitle">Full Stack Developer and Freelancer</span></h3>
+                <h6 id="mainabt"><span id="spn"> MIJ is a self taught fullstack Web dev </span><br><span id="spn1">who helps bring enterpreneurs ideas to life.</span> <br><span id="spn2">I build well designed websites for specific purposes.</h6></span>
+                <button id="abtbtn" onclick="moveSkills()" onmouseover="
+                document.querySelector('#spnbtn').classList.add('animate');
+                document.querySelector('.animate').innerHTML = `<span id= 'sppn'>></span>`
+                " onmouseleave=" document.querySelector('#spnbtn').classList.remove('animate');
+                document.querySelector('#spnbtn').innerHTML = `<span>></span>`
+                ">Technologies I Know <span id="spnbtn">></span></button>
+            </div>
+            <div class="abtimg"> 
+            <span id="abtimgspn"></span></div>
+        </section>
+        <!--abt section end-->
+        <!--home section-->
+        <section id="Home">
+            <img src="5e416571-2b5d-4982-acb3-b6615dedb1b0.jpg" id="homebg">
+            
+            
+        <h1 id="greetings">Hey There, <br>I'm<span id="greet1"> MIJ</span></h1>
+        <h3 id="knowledge">I am into <span class="typewriter" id="typingtxt">Web Development</span>
+            <span class="typewriter1" id="typingtxt1">Freelancing</span>
+            <span class="typewriter2" id="typingtxt2">Software Engineering</span>
+        </h3>
+            <img src="39874c7f-ddbf-4144-ad14-76d310f50958.jpeg" id="homeimg">
+            
+        </section>
+        <!--home section end-->
+            <!--prj section-->
+            <div id="prjdiv">
+                <!--prj-->
+               <div id="prjimgs">
+                <a href="todo.html"> <img src="Screenshot (113).png" id="prj1"></a>
+               </div>
+               <!--prj end-->
+               <!--prj1-->
+               <div id="prjimgs1"><a href="todo.html"> <img src="Screenshot (113).png" id="prj1"></a></div> 
+               <!--prj1 end-->
+               <!--prj2-->
+               <div id="prjimgs2"><a href="todo.html"> <img src="Screenshot (113).png" id="prj1"></a></div> 
+               <!--prj2 end-->
+               <!--prj3-->
+               <div id="prjimgs3"><a href="todo.html"> <img src="Screenshot (113).png" id="prj1"></a></div> 
+               <!--prj3 end-->
+               <!--prj4-->
+               <div id="prjimgs4"><a href="todo.html"> <img src="Screenshot (113).png" id="prj1"></a></div> 
+               <!--prj4 end-->
+            </div>
+            <h5 id="prj1head">Projects</h5>
+            <button id="move1" onclick="moveLeft()"> < </button>
+            <button id="move2" onclick="moveRight()"> > </button>
+        </section>
+        <!--prj section end-->
+
+        <!--skills section-->
+        <div id="skillsimg">
+            <img src="d961337e-cf76-496a-987e-df54eab870b9.jpeg" id="sillsimg">
+        </div>
+        </section>
+        <!--skills section end-->
+        </section>
+        
+        <!--ctc section-->
+        <div id="ctcblock">
+
+        </div>
+        </section>
+        <!--ctc section end-->
+    
+    </div>
+    <!--navbar section-->
+    <div id="headertag">
+        <nav>
+        <img src="BackgroundEraser_20250619_184335595.png" id="imglogo">
+        <div id="logoname">MIJ_Portfolio</div>
+    <li><li><a   id="headerbtn" onclick="moveHome()"> Home </a></li>
+    <li><a   id="headerbtn1" onclick="movePrj()"> Projects </a></li>
+        <li><a  id="headerbtn2" onclick="moveAbt()"> About</a></li>
+        <li><a  id="headerbtn3" onclick="moveSkills()"> Skills </a></li>
+        <li><a id="headerbtn4" onclick="moveCtc()"> Contact </a></li>
+    </li>
+        </nav> 
+    </div>
+    <!--navbar section end-->
+    
+        
+</div>  
+<script src="PORTFOLIO.JS"></script>
+</body>
+</html>
